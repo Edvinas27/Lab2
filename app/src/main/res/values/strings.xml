@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="iveskite_norima_teksta">Iveskite norima teksta</string>
+    <string name="ivesti_norima_teksta">Ivesti norima teksta</string>
+    <string name="cia_bus_rodomas_ivestas_tekstas">Cia bus rodomas ivestas tekstas</string>
+    <string name="siusti_teksta_su_rezultatais">Siusti teksta su rezultatais</string>
+    <string name="rezultatas">Rezultatas</string>
+    <string name="paskaiciuok_zodzius">Paskaiciuok zodzius</string>
+    <string name="ivesk_norima_teksta">Ivesk norima teksta</string>
+    <string name="suskaiciuoti_zodzius">Suskaiciuoti zodzius</string>
+</resources>
